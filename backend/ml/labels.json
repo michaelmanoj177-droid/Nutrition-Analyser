@@ -1,0 +1,11 @@
+{
+  "note": "This is the curated set of ImageNet class names we treat as recognized foods for this MVP. MobileNetV2 is used as pretrained on ImageNet (1000 classes) with NO food-specific fine-tuning in this build - see README for why, and for how to swap in a Food-101 fine-tuned model later. Predictions whose top ImageNet label falls outside this set are reported to the user as 'not confidently recognized as food' rather than guessed at.",
+  "accepted_labels": [
+    "cheeseburger", "hotdog", "pizza", "ice_cream", "guacamole", "burrito",
+    "pretzel", "bagel", "french_loaf", "meat_loaf", "pomegranate", "banana",
+    "orange", "lemon", "strawberry", "pineapple", "fig", "custard_apple",
+    "broccoli", "cauliflower", "zucchini", "cucumber", "artichoke",
+    "bell_pepper", "mushroom", "corn", "carbonara", "espresso",
+    "chocolate_sauce", "trifle", "waffle", "potpie"
+  ]
+}
