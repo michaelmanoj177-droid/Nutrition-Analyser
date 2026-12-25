@@ -31,5 +31,15 @@
   "trifle": {"calories": 250, "protein_g": 4, "carbs_g": 35, "fat_g": 10, "fiber_g": 1, "serving": "1 cup (~150g)"},
   "waffle": {"calories": 218, "protein_g": 6, "carbs_g": 25, "fat_g": 11, "fiber_g": 1.2, "serving": "1 waffle (~75g)"},
   "potpie": {"calories": 400, "protein_g": 12, "carbs_g": 35, "fat_g": 23, "fiber_g": 2, "serving": "1 slice (~200g)"},
+  "rice": {"calories": 130, "protein_g": 2.4, "carbs_g": 28.3, "fat_g": 0.3, "fiber_g": 0.4, "serving": "100g cooked"},
+  "chicken_curry": {"calories": 186, "protein_g": 16.7, "carbs_g": 4.2, "fat_g": 12.0, "fiber_g": 1.1, "serving": "100g"},
+  "sambar": {"calories": 75, "protein_g": 4.2, "carbs_g": 10.5, "fat_g": 2.1, "fiber_g": 2.5, "serving": "100g"},
+  "vegetables": {"calories": 70, "protein_g": 3.0, "carbs_g": 12.0, "fat_g": 1.5, "fiber_g": 3.5, "serving": "100g cooked"},
+  "dal": {"calories": 116, "protein_g": 9.0, "carbs_g": 20.0, "fat_g": 1.8, "fiber_g": 3.2, "serving": "100g"},
+  "naan": {"calories": 262, "protein_g": 7.6, "carbs_g": 45.4, "fat_g": 5.2, "fiber_g": 2.2, "serving": "100g"},
+  "salad": {"calories": 33, "protein_g": 1.5, "carbs_g": 6.0, "fat_g": 0.5, "fiber_g": 2.1, "serving": "100g fresh"},
+  "steak": {"calories": 271, "protein_g": 26.0, "carbs_g": 0.0, "fat_g": 18.0, "fiber_g": 0.0, "serving": "100g grilled"},
+  "pasta": {"calories": 131, "protein_g": 5.0, "carbs_g": 25.0, "fat_g": 1.1, "fiber_g": 1.8, "serving": "100g cooked"},
+  "bread": {"calories": 265, "protein_g": 9.0, "carbs_g": 49.0, "fat_g": 3.2, "fiber_g": 2.7, "serving": "100g"},
   "plate": {"calories": 0, "protein_g": 0, "carbs_g": 0, "fat_g": 0, "fiber_g": 0, "serving": "n/a - not food"}
 }

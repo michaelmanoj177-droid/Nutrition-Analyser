@@ -11,6 +11,7 @@ import UploadFood from './pages/UploadFood'
 import BarcodeScanner from './pages/BarcodeScanner'
 import MealHistory from './pages/MealHistory'
 import Reports from './pages/Reports'
+import AnalyzeMeal from './pages/AnalyzeMeal'
 
 function ProtectedRoute({ children }) {
   const { user } = useAuth()
@@ -32,12 +33,14 @@ function AppRoutes() {
         }
       >
         <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="/analyze-meal" element={<AnalyzeMeal />} />
         <Route path="/profile" element={<Profile />} />
         <Route path="/upload-food" element={<UploadFood />} />
         <Route path="/barcode" element={<BarcodeScanner />} />
         <Route path="/meals" element={<MealHistory />} />
         <Route path="/reports" element={<Reports />} />
       </Route>
+
 
       <Route path="*" element={<Navigate to="/dashboard" replace />} />
     </Routes>

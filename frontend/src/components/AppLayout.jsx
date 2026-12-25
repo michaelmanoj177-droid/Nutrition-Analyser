@@ -13,16 +13,19 @@ import {
   User,
   LogOut,
   Sparkles,
+  Utensils,
 } from 'lucide-react'
 
 const navItems = [
   { to: '/dashboard', label: 'Dashboard', icon: LayoutDashboard },
+  { to: '/analyze-meal', label: 'Analyze Meal', icon: Utensils },
   { to: '/upload-food', label: 'Scan Food', icon: Camera },
   { to: '/barcode', label: 'Barcode', icon: Barcode },
   { to: '/meals', label: 'Meal History', icon: UtensilsCrossed },
   { to: '/reports', label: 'Reports', icon: BarChart3 },
   { to: '/profile', label: 'Profile', icon: User },
 ]
+
 
 export default function AppLayout() {
   const { user, logout } = useAuth()

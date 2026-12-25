@@ -36,9 +36,10 @@ export default {
         cream: '#0b1324',
       },
       fontFamily: {
-        display: ['"Outfit"', '"Plus Jakarta Sans"', 'sans-serif'],
-        sans: ['"Inter"', 'system-ui', 'sans-serif'],
+        display: ['"Syne"', '"Outfit"', '"Plus Jakarta Sans"', 'sans-serif'],
+        sans: ['"Plus Jakarta Sans"', '"Outfit"', 'system-ui', 'sans-serif'],
       },
+
       animation: {
         'spin-slow': 'spin 12s linear infinite',
         'pulse-glow': 'pulseGlow 2.5s ease-in-out infinite',

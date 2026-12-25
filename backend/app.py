@@ -12,6 +12,7 @@ from routes.predict_routes import predict_bp
 from routes.barcode_routes import barcode_bp
 from routes.report_routes import report_bp
 from routes.chatbot_routes import chatbot_bp
+from routes.meal_analysis_routes import meal_analysis_bp
 
 
 def create_app():
@@ -34,6 +35,8 @@ def create_app():
     app.register_blueprint(barcode_bp)
     app.register_blueprint(report_bp)
     app.register_blueprint(chatbot_bp)
+    app.register_blueprint(meal_analysis_bp)
+
 
 
     @app.get("/")

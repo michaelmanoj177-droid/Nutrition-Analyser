@@ -87,9 +87,7 @@ nutrition-analyzer-v2/
 ### 1. Backend
 
 ```bash
-cd backend
-python3 -m venv venv
-source venv/bin/activate        # Windows: venv\Scripts\activate
+      # Windows: venv\Scripts\activate
 pip install -r requirements.txt
 
 # Fetch the MobileNetV2 weights + ImageNet label file (~7MB total)
