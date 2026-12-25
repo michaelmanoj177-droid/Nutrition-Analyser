@@ -11,6 +11,6 @@ reportlab==4.2.2
 matplotlib==3.9.2
 requests==2.32.3
 python-dotenv==1.0.1
-tensorflow-cpu==2.21.0
+tensorflow-cpu==2.22.0
 numpy
 gunicorn==23.0.0
